@@ -6,12 +6,11 @@ from pathlib import Path
 def analyze_repository(repo_path):
     path = Path(repo_path).resolve()
 
-    # Check whether the repository path exists
+    # Validate repository path
     if not path.exists():
         print("Error: Repository path does not exist.")
         return
 
-    # Check whether the path is a folder
     if not path.is_dir():
         print("Error: The given path is not a directory.")
         return
@@ -27,6 +26,72 @@ def analyze_repository(repo_path):
         else:
             print(f"[FILE] {item.name}")
 
+    # Locate README
+    print("\n--- README ANALYSIS ---")
+
+    readme_path = path / "README.md"
+
+    if not readme_path.exists() or not readme_path.is_file():
+        print("README.md not found in this repository.")
+        return
+
+    content = readme_path.read_text(
+        encoding="utf-8",
+        errors="replace"
+    )
+
+    # Extract project information
+    lines = content.splitlines()
+
+    print("\n--- PROJECT INFORMATION ---")
+
+    # Extract project name
+    project_name = "Not found"
+
+    for line in lines:
+        if line.startswith("# "):
+            project_name = line[2:].strip()
+            break
+
+    print(f"Project Name: {project_name}")
+
+    # Extract description
+    description = "Not found"
+
+    for i, line in enumerate(lines):
+        if line.startswith("# "):
+            for next_line in lines[i + 1:]:
+                next_line = next_line.strip()
+
+                if next_line and not next_line.startswith("<"):
+                    description = next_line
+                    break
+            break
+
+    print(f"Description: {description}")
+
+    # Extract features
+    print("\nMain Features:")
+
+    features = []
+
+    for i, line in enumerate(lines):
+        if "in three points" in line.lower():
+            for next_line in lines[i + 1:]:
+                next_line = next_line.strip()
+
+                if next_line.startswith(("- ", "* ")):
+                    features.append(next_line[2:])
+
+                elif next_line and features:
+                    break
+
+    if features:
+        for feature in features:
+            print(f"- {feature}")
+    else:
+        print("No features found.")
+
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(
@@ -41,4 +106,3 @@ if __name__ == "__main__":
     args = parser.parse_args()
 
     analyze_repository(args.repo_path)
-
