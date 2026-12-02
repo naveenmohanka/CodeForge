@@ -1,4 +1,5 @@
 
+
 from pathlib import Path
 
 
@@ -16,7 +17,7 @@ def analyze_structure(repo_path):
     print("\n--- Repository Structure Analysis ---")
     print(f"\nRepository: {repo_path.resolve()}")
 
-    # Display top-level folders and files
+    # Display top-level files and folders
     print("\nTop-Level Structure:")
 
     for item in sorted(repo_path.iterdir()):
@@ -24,6 +25,28 @@ def analyze_structure(repo_path):
             print(f"[DIR]  {item.name}/")
         else:
             print(f"[FILE] {item.name}")
+
+    # Count files and folders recursively
+    total_files = 0
+    total_folders = 0
+
+    ignored_folders = {".git", "__pycache__"}
+
+    for item in repo_path.rglob("*"):
+        if any(
+            part in ignored_folders
+            for part in item.relative_to(repo_path).parts
+        ):
+            continue
+
+        if item.is_file():
+            total_files += 1
+        elif item.is_dir():
+            total_folders += 1
+
+    print("\nRepository Statistics:")
+    print(f"Total files: {total_files}")
+    print(f"Total folders: {total_folders}")
 
     # Identify important folders
     important_folders = [
