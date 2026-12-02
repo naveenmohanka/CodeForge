@@ -6,6 +6,7 @@ from repository_analyzer.dependency_analyzer import analyze_dependencies
 from repository_analyzer.structure_analyzer import analyze_structure
 from repository_analyzer.language_analyzer import analyze_languages
 from repository_analyzer.code_statistics import analyze_code_statistics
+from repository_analyzer.todo_analyzer import analyze_todos
 
 
 def main():
@@ -32,8 +33,9 @@ def main():
     print("\n[5] CODE FILE STATISTICS")
     analyze_code_statistics(repo_path)
 
+    print("\n[6] TODO AND FIXME ANALYSIS")
+    analyze_todos(repo_path)
+
 
 if __name__ == "__main__":
     main()
-
-
