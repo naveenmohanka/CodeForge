@@ -5,10 +5,10 @@ from repository_analyzer.analyzer import analyze_repository
 from repository_analyzer.dependency_analyzer import analyze_dependencies
 from repository_analyzer.structure_analyzer import analyze_structure
 from repository_analyzer.language_analyzer import analyze_languages
+from repository_analyzer.code_statistics import analyze_code_statistics
 
 
 def main():
-    # Get repository path from command line
     if len(sys.argv) < 2:
         print("Please provide a repository path.")
         return
@@ -29,7 +29,11 @@ def main():
     print("\n[4] PROGRAMMING LANGUAGE ANALYSIS")
     analyze_languages(repo_path)
 
+    print("\n[5] CODE FILE STATISTICS")
+    analyze_code_statistics(repo_path)
+
 
 if __name__ == "__main__":
     main()
+
 
