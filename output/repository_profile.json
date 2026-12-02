@@ -152,5 +152,2770 @@
         "fixme_count": 0,
         "todo_items": [],
         "fixme_items": []
+    },
+    "existing_features": [
+        "Arbitrary nesting of commands",
+        "Automatic help page generation",
+        "Supports lazy loading of subcommands at runtime"
+    ],
+    "important_files": [
+        "src\\click\\core.py",
+        "src\\click\\decorators.py",
+        "src\\click\\exceptions.py",
+        "src\\click\\formatting.py",
+        "src\\click\\globals.py",
+        "src\\click\\parser.py",
+        "src\\click\\shell_completion.py",
+        "src\\click\\termui.py",
+        "src\\click\\testing.py",
+        "src\\click\\types.py",
+        "src\\click\\utils.py",
+        "src\\click\\_compat.py",
+        "src\\click\\_termui_impl.py",
+        "src\\click\\_textwrap.py",
+        "src\\click\\_utils.py",
+        "src\\click\\_winconsole.py",
+        "src\\click\\__init__.py"
+    ],
+    "code_entities": {
+        "functions": [
+            {
+                "name": "_complete_visible_commands",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "_check_nested_chain",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "_echo_aborted",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "_outside_click_stacklevel",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "_format_deprecated_label",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "_format_deprecated_suffix",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "batch",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "augment_usage_errors",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "iter_params_for_processing",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "_check_iter",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "__getattr__",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "sort_key",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "__init__",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "protected_args",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "to_info_dict",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "__enter__",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "__exit__",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "scope",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "meta",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "make_formatter",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "with_resource",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "call_on_close",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "close",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "_close_with_exception_info",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "command_path",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "find_root",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "find_object",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "ensure_object",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "_default_map_has",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "lookup_default",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "lookup_default",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "lookup_default",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "fail",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "abort",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "exit",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "get_usage",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "get_help",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "_make_sub_context",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "invoke",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "invoke",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "invoke",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "forward",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "set_parameter_source",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "get_parameter_source",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "__init__",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "to_info_dict",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "__repr__",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "get_usage",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "get_params",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "format_usage",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "collect_usage_pieces",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "get_help_option_names",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "get_help_option",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "make_parser",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "get_help",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "get_short_help_str",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "format_help",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "format_help_text",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "format_options",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "format_arguments",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "format_epilog",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "make_context",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "parse_args",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "invoke",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "shell_complete",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "main",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "main",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "main",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "_main_shell_completion",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "__call__",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "__subclasscheck__",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "__instancecheck__",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "__init__",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "to_info_dict",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "add_command",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "command",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "command",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "command",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "group",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "group",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "group",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "result_callback",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "get_command",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "list_commands",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "collect_usage_pieces",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "format_options",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "format_commands",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "parse_args",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "invoke",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "resolve_command",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "shell_complete",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "__init__",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "add_source",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "get_command",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "list_commands",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "__init_subclass__",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "__init__",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "_hide_unset",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "to_info_dict",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "__repr__",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "_parse_decls",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "_check_name_is_usable",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "spec",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "human_readable_name",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "get_help_spec",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "make_metavar",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "get_default",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "get_default",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "get_default",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "add_to_parser",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "consume_value",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "type_cast_value",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "value_is_missing",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "process_value",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "resolve_envvar_value",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "value_from_envvar",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "handle_parse_result",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "get_help_record",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "get_usage_pieces",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "get_error_hint",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "shell_complete",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "__init__",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "is_bool_flag",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "flag_activation_value",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "_infer_flag_kind",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "_pick_type",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "_resolve_lazy_default",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "_validate",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "to_info_dict",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "get_default",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "get_error_hint",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "_check_name_is_normalized",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "_parse_decls",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "add_to_parser",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "get_help_spec",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "get_help_record",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "get_help_extra",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "prompt_for_value",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "resolve_envvar_value",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "value_from_envvar",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "consume_value",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "process_value",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "__init__",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "spec",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "make_metavar",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "_parse_decls",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "get_usage_pieces",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "get_help_spec",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "get_help_record",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "get_error_hint",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "add_to_parser",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "decorator",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "decorator",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "decorator",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "_process_result",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "check_iter",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "_write_opts",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "function",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "convert",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "convert",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "convert",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "pass_context",
+                "file": "src\\click\\decorators.py"
+            },
+            {
+                "name": "pass_obj",
+                "file": "src\\click\\decorators.py"
+            },
+            {
+                "name": "make_pass_decorator",
+                "file": "src\\click\\decorators.py"
+            },
+            {
+                "name": "pass_meta_key",
+                "file": "src\\click\\decorators.py"
+            },
+            {
+                "name": "command",
+                "file": "src\\click\\decorators.py"
+            },
+            {
+                "name": "command",
+                "file": "src\\click\\decorators.py"
+            },
+            {
+                "name": "command",
+                "file": "src\\click\\decorators.py"
+            },
+            {
+                "name": "command",
+                "file": "src\\click\\decorators.py"
+            },
+            {
+                "name": "command",
+                "file": "src\\click\\decorators.py"
+            },
+            {
+                "name": "group",
+                "file": "src\\click\\decorators.py"
+            },
+            {
+                "name": "group",
+                "file": "src\\click\\decorators.py"
+            },
+            {
+                "name": "group",
+                "file": "src\\click\\decorators.py"
+            },
+            {
+                "name": "group",
+                "file": "src\\click\\decorators.py"
+            },
+            {
+                "name": "group",
+                "file": "src\\click\\decorators.py"
+            },
+            {
+                "name": "_param_memo",
+                "file": "src\\click\\decorators.py"
+            },
+            {
+                "name": "argument",
+                "file": "src\\click\\decorators.py"
+            },
+            {
+                "name": "option",
+                "file": "src\\click\\decorators.py"
+            },
+            {
+                "name": "confirmation_option",
+                "file": "src\\click\\decorators.py"
+            },
+            {
+                "name": "password_option",
+                "file": "src\\click\\decorators.py"
+            },
+            {
+                "name": "version_option",
+                "file": "src\\click\\decorators.py"
+            },
+            {
+                "name": "custom_version_option",
+                "file": "src\\click\\decorators.py"
+            },
+            {
+                "name": "help_option",
+                "file": "src\\click\\decorators.py"
+            },
+            {
+                "name": "new_func",
+                "file": "src\\click\\decorators.py"
+            },
+            {
+                "name": "new_func",
+                "file": "src\\click\\decorators.py"
+            },
+            {
+                "name": "decorator",
+                "file": "src\\click\\decorators.py"
+            },
+            {
+                "name": "decorator",
+                "file": "src\\click\\decorators.py"
+            },
+            {
+                "name": "decorator",
+                "file": "src\\click\\decorators.py"
+            },
+            {
+                "name": "decorator",
+                "file": "src\\click\\decorators.py"
+            },
+            {
+                "name": "decorator",
+                "file": "src\\click\\decorators.py"
+            },
+            {
+                "name": "callback",
+                "file": "src\\click\\decorators.py"
+            },
+            {
+                "name": "callback",
+                "file": "src\\click\\decorators.py"
+            },
+            {
+                "name": "show_version",
+                "file": "src\\click\\decorators.py"
+            },
+            {
+                "name": "show_help",
+                "file": "src\\click\\decorators.py"
+            },
+            {
+                "name": "new_func",
+                "file": "src\\click\\decorators.py"
+            },
+            {
+                "name": "new_func",
+                "file": "src\\click\\decorators.py"
+            },
+            {
+                "name": "_join_param_hints",
+                "file": "src\\click\\exceptions.py"
+            },
+            {
+                "name": "_format_possibilities",
+                "file": "src\\click\\exceptions.py"
+            },
+            {
+                "name": "__init__",
+                "file": "src\\click\\exceptions.py"
+            },
+            {
+                "name": "format_message",
+                "file": "src\\click\\exceptions.py"
+            },
+            {
+                "name": "__str__",
+                "file": "src\\click\\exceptions.py"
+            },
+            {
+                "name": "show",
+                "file": "src\\click\\exceptions.py"
+            },
+            {
+                "name": "__init__",
+                "file": "src\\click\\exceptions.py"
+            },
+            {
+                "name": "show",
+                "file": "src\\click\\exceptions.py"
+            },
+            {
+                "name": "__init__",
+                "file": "src\\click\\exceptions.py"
+            },
+            {
+                "name": "format_message",
+                "file": "src\\click\\exceptions.py"
+            },
+            {
+                "name": "__init__",
+                "file": "src\\click\\exceptions.py"
+            },
+            {
+                "name": "format_message",
+                "file": "src\\click\\exceptions.py"
+            },
+            {
+                "name": "__str__",
+                "file": "src\\click\\exceptions.py"
+            },
+            {
+                "name": "__init__",
+                "file": "src\\click\\exceptions.py"
+            },
+            {
+                "name": "format_message",
+                "file": "src\\click\\exceptions.py"
+            },
+            {
+                "name": "__init__",
+                "file": "src\\click\\exceptions.py"
+            },
+            {
+                "name": "format_message",
+                "file": "src\\click\\exceptions.py"
+            },
+            {
+                "name": "__init__",
+                "file": "src\\click\\exceptions.py"
+            },
+            {
+                "name": "__init__",
+                "file": "src\\click\\exceptions.py"
+            },
+            {
+                "name": "show",
+                "file": "src\\click\\exceptions.py"
+            },
+            {
+                "name": "__init__",
+                "file": "src\\click\\exceptions.py"
+            },
+            {
+                "name": "format_message",
+                "file": "src\\click\\exceptions.py"
+            },
+            {
+                "name": "__init__",
+                "file": "src\\click\\exceptions.py"
+            },
+            {
+                "name": "measure_table",
+                "file": "src\\click\\formatting.py"
+            },
+            {
+                "name": "iter_rows",
+                "file": "src\\click\\formatting.py"
+            },
+            {
+                "name": "wrap_text",
+                "file": "src\\click\\formatting.py"
+            },
+            {
+                "name": "join_options",
+                "file": "src\\click\\formatting.py"
+            },
+            {
+                "name": "_flush_par",
+                "file": "src\\click\\formatting.py"
+            },
+            {
+                "name": "__init__",
+                "file": "src\\click\\formatting.py"
+            },
+            {
+                "name": "write",
+                "file": "src\\click\\formatting.py"
+            },
+            {
+                "name": "indent",
+                "file": "src\\click\\formatting.py"
+            },
+            {
+                "name": "dedent",
+                "file": "src\\click\\formatting.py"
+            },
+            {
+                "name": "write_usage",
+                "file": "src\\click\\formatting.py"
+            },
+            {
+                "name": "write_heading",
+                "file": "src\\click\\formatting.py"
+            },
+            {
+                "name": "write_paragraph",
+                "file": "src\\click\\formatting.py"
+            },
+            {
+                "name": "write_text",
+                "file": "src\\click\\formatting.py"
+            },
+            {
+                "name": "write_dl",
+                "file": "src\\click\\formatting.py"
+            },
+            {
+                "name": "section",
+                "file": "src\\click\\formatting.py"
+            },
+            {
+                "name": "indentation",
+                "file": "src\\click\\formatting.py"
+            },
+            {
+                "name": "getvalue",
+                "file": "src\\click\\formatting.py"
+            },
+            {
+                "name": "get_current_context",
+                "file": "src\\click\\globals.py"
+            },
+            {
+                "name": "get_current_context",
+                "file": "src\\click\\globals.py"
+            },
+            {
+                "name": "get_current_context",
+                "file": "src\\click\\globals.py"
+            },
+            {
+                "name": "push_context",
+                "file": "src\\click\\globals.py"
+            },
+            {
+                "name": "pop_context",
+                "file": "src\\click\\globals.py"
+            },
+            {
+                "name": "resolve_color_default",
+                "file": "src\\click\\globals.py"
+            },
+            {
+                "name": "_unpack_args",
+                "file": "src\\click\\parser.py"
+            },
+            {
+                "name": "_split_opt",
+                "file": "src\\click\\parser.py"
+            },
+            {
+                "name": "_normalize_opt",
+                "file": "src\\click\\parser.py"
+            },
+            {
+                "name": "__getattr__",
+                "file": "src\\click\\parser.py"
+            },
+            {
+                "name": "_fetch",
+                "file": "src\\click\\parser.py"
+            },
+            {
+                "name": "__init__",
+                "file": "src\\click\\parser.py"
+            },
+            {
+                "name": "takes_value",
+                "file": "src\\click\\parser.py"
+            },
+            {
+                "name": "process",
+                "file": "src\\click\\parser.py"
+            },
+            {
+                "name": "__init__",
+                "file": "src\\click\\parser.py"
+            },
+            {
+                "name": "process",
+                "file": "src\\click\\parser.py"
+            },
+            {
+                "name": "__init__",
+                "file": "src\\click\\parser.py"
+            },
+            {
+                "name": "__init__",
+                "file": "src\\click\\parser.py"
+            },
+            {
+                "name": "add_option",
+                "file": "src\\click\\parser.py"
+            },
+            {
+                "name": "add_argument",
+                "file": "src\\click\\parser.py"
+            },
+            {
+                "name": "parse_args",
+                "file": "src\\click\\parser.py"
+            },
+            {
+                "name": "_process_args_for_args",
+                "file": "src\\click\\parser.py"
+            },
+            {
+                "name": "_process_args_for_options",
+                "file": "src\\click\\parser.py"
+            },
+            {
+                "name": "_match_long_opt",
+                "file": "src\\click\\parser.py"
+            },
+            {
+                "name": "_match_short_opt",
+                "file": "src\\click\\parser.py"
+            },
+            {
+                "name": "_get_value_from_state",
+                "file": "src\\click\\parser.py"
+            },
+            {
+                "name": "_process_opts",
+                "file": "src\\click\\parser.py"
+            },
+            {
+                "name": "shell_complete",
+                "file": "src\\click\\shell_completion.py"
+            },
+            {
+                "name": "add_completion_class",
+                "file": "src\\click\\shell_completion.py"
+            },
+            {
+                "name": "get_completion_class",
+                "file": "src\\click\\shell_completion.py"
+            },
+            {
+                "name": "get_completion_class",
+                "file": "src\\click\\shell_completion.py"
+            },
+            {
+                "name": "get_completion_class",
+                "file": "src\\click\\shell_completion.py"
+            },
+            {
+                "name": "get_completion_class",
+                "file": "src\\click\\shell_completion.py"
+            },
+            {
+                "name": "get_completion_class",
+                "file": "src\\click\\shell_completion.py"
+            },
+            {
+                "name": "split_arg_string",
+                "file": "src\\click\\shell_completion.py"
+            },
+            {
+                "name": "_is_incomplete_argument",
+                "file": "src\\click\\shell_completion.py"
+            },
+            {
+                "name": "_start_of_option",
+                "file": "src\\click\\shell_completion.py"
+            },
+            {
+                "name": "_is_incomplete_option",
+                "file": "src\\click\\shell_completion.py"
+            },
+            {
+                "name": "_resolve_context",
+                "file": "src\\click\\shell_completion.py"
+            },
+            {
+                "name": "_resolve_incomplete",
+                "file": "src\\click\\shell_completion.py"
+            },
+            {
+                "name": "__init__",
+                "file": "src\\click\\shell_completion.py"
+            },
+            {
+                "name": "__getattr__",
+                "file": "src\\click\\shell_completion.py"
+            },
+            {
+                "name": "__init__",
+                "file": "src\\click\\shell_completion.py"
+            },
+            {
+                "name": "func_name",
+                "file": "src\\click\\shell_completion.py"
+            },
+            {
+                "name": "source_vars",
+                "file": "src\\click\\shell_completion.py"
+            },
+            {
+                "name": "source",
+                "file": "src\\click\\shell_completion.py"
+            },
+            {
+                "name": "get_completion_args",
+                "file": "src\\click\\shell_completion.py"
+            },
+            {
+                "name": "get_completions",
+                "file": "src\\click\\shell_completion.py"
+            },
+            {
+                "name": "format_completion",
+                "file": "src\\click\\shell_completion.py"
+            },
+            {
+                "name": "complete",
+                "file": "src\\click\\shell_completion.py"
+            },
+            {
+                "name": "_check_version",
+                "file": "src\\click\\shell_completion.py"
+            },
+            {
+                "name": "source",
+                "file": "src\\click\\shell_completion.py"
+            },
+            {
+                "name": "get_completion_args",
+                "file": "src\\click\\shell_completion.py"
+            },
+            {
+                "name": "format_completion",
+                "file": "src\\click\\shell_completion.py"
+            },
+            {
+                "name": "get_completion_args",
+                "file": "src\\click\\shell_completion.py"
+            },
+            {
+                "name": "format_completion",
+                "file": "src\\click\\shell_completion.py"
+            },
+            {
+                "name": "get_completion_args",
+                "file": "src\\click\\shell_completion.py"
+            },
+            {
+                "name": "format_completion",
+                "file": "src\\click\\shell_completion.py"
+            },
+            {
+                "name": "get_completion_args",
+                "file": "src\\click\\shell_completion.py"
+            },
+            {
+                "name": "format_completion",
+                "file": "src\\click\\shell_completion.py"
+            },
+            {
+                "name": "_mask_hidden_input",
+                "file": "src\\click\\termui.py"
+            },
+            {
+                "name": "hidden_prompt_func",
+                "file": "src\\click\\termui.py"
+            },
+            {
+                "name": "_readline_prompt",
+                "file": "src\\click\\termui.py"
+            },
+            {
+                "name": "_build_prompt",
+                "file": "src\\click\\termui.py"
+            },
+            {
+                "name": "_format_default",
+                "file": "src\\click\\termui.py"
+            },
+            {
+                "name": "prompt",
+                "file": "src\\click\\termui.py"
+            },
+            {
+                "name": "prompt",
+                "file": "src\\click\\termui.py"
+            },
+            {
+                "name": "prompt",
+                "file": "src\\click\\termui.py"
+            },
+            {
+                "name": "confirm",
+                "file": "src\\click\\termui.py"
+            },
+            {
+                "name": "get_pager_file",
+                "file": "src\\click\\termui.py"
+            },
+            {
+                "name": "echo_via_pager",
+                "file": "src\\click\\termui.py"
+            },
+            {
+                "name": "progressbar",
+                "file": "src\\click\\termui.py"
+            },
+            {
+                "name": "progressbar",
+                "file": "src\\click\\termui.py"
+            },
+            {
+                "name": "progressbar",
+                "file": "src\\click\\termui.py"
+            },
+            {
+                "name": "clear",
+                "file": "src\\click\\termui.py"
+            },
+            {
+                "name": "_interpret_color",
+                "file": "src\\click\\termui.py"
+            },
+            {
+                "name": "style",
+                "file": "src\\click\\termui.py"
+            },
+            {
+                "name": "unstyle",
+                "file": "src\\click\\termui.py"
+            },
+            {
+                "name": "secho",
+                "file": "src\\click\\termui.py"
+            },
+            {
+                "name": "edit",
+                "file": "src\\click\\termui.py"
+            },
+            {
+                "name": "edit",
+                "file": "src\\click\\termui.py"
+            },
+            {
+                "name": "edit",
+                "file": "src\\click\\termui.py"
+            },
+            {
+                "name": "edit",
+                "file": "src\\click\\termui.py"
+            },
+            {
+                "name": "launch",
+                "file": "src\\click\\termui.py"
+            },
+            {
+                "name": "getchar",
+                "file": "src\\click\\termui.py"
+            },
+            {
+                "name": "raw_terminal",
+                "file": "src\\click\\termui.py"
+            },
+            {
+                "name": "pause",
+                "file": "src\\click\\termui.py"
+            },
+            {
+                "name": "prompt_func",
+                "file": "src\\click\\termui.py"
+            },
+            {
+                "name": "_pause_echo",
+                "file": "src\\click\\testing.py"
+            },
+            {
+                "name": "make_input_stream",
+                "file": "src\\click\\testing.py"
+            },
+            {
+                "name": "__init__",
+                "file": "src\\click\\testing.py"
+            },
+            {
+                "name": "__getattr__",
+                "file": "src\\click\\testing.py"
+            },
+            {
+                "name": "_echo",
+                "file": "src\\click\\testing.py"
+            },
+            {
+                "name": "read",
+                "file": "src\\click\\testing.py"
+            },
+            {
+                "name": "read1",
+                "file": "src\\click\\testing.py"
+            },
+            {
+                "name": "readline",
+                "file": "src\\click\\testing.py"
+            },
+            {
+                "name": "readlines",
+                "file": "src\\click\\testing.py"
+            },
+            {
+                "name": "__iter__",
+                "file": "src\\click\\testing.py"
+            },
+            {
+                "name": "__repr__",
+                "file": "src\\click\\testing.py"
+            },
+            {
+                "name": "__init__",
+                "file": "src\\click\\testing.py"
+            },
+            {
+                "name": "start",
+                "file": "src\\click\\testing.py"
+            },
+            {
+                "name": "stop",
+                "file": "src\\click\\testing.py"
+            },
+            {
+                "name": "__init__",
+                "file": "src\\click\\testing.py"
+            },
+            {
+                "name": "flush",
+                "file": "src\\click\\testing.py"
+            },
+            {
+                "name": "write",
+                "file": "src\\click\\testing.py"
+            },
+            {
+                "name": "__init__",
+                "file": "src\\click\\testing.py"
+            },
+            {
+                "name": "__init__",
+                "file": "src\\click\\testing.py"
+            },
+            {
+                "name": "close",
+                "file": "src\\click\\testing.py"
+            },
+            {
+                "name": "fileno",
+                "file": "src\\click\\testing.py"
+            },
+            {
+                "name": "name",
+                "file": "src\\click\\testing.py"
+            },
+            {
+                "name": "mode",
+                "file": "src\\click\\testing.py"
+            },
+            {
+                "name": "__init__",
+                "file": "src\\click\\testing.py"
+            },
+            {
+                "name": "output",
+                "file": "src\\click\\testing.py"
+            },
+            {
+                "name": "stdout",
+                "file": "src\\click\\testing.py"
+            },
+            {
+                "name": "stderr",
+                "file": "src\\click\\testing.py"
+            },
+            {
+                "name": "__repr__",
+                "file": "src\\click\\testing.py"
+            },
+            {
+                "name": "__init__",
+                "file": "src\\click\\testing.py"
+            },
+            {
+                "name": "get_default_prog_name",
+                "file": "src\\click\\testing.py"
+            },
+            {
+                "name": "make_env",
+                "file": "src\\click\\testing.py"
+            },
+            {
+                "name": "isolation",
+                "file": "src\\click\\testing.py"
+            },
+            {
+                "name": "invoke",
+                "file": "src\\click\\testing.py"
+            },
+            {
+                "name": "isolated_filesystem",
+                "file": "src\\click\\testing.py"
+            },
+            {
+                "name": "visible_input",
+                "file": "src\\click\\testing.py"
+            },
+            {
+                "name": "hidden_input",
+                "file": "src\\click\\testing.py"
+            },
+            {
+                "name": "_getchar",
+                "file": "src\\click\\testing.py"
+            },
+            {
+                "name": "should_strip_ansi",
+                "file": "src\\click\\testing.py"
+            },
+            {
+                "name": "_patched_pdb_init",
+                "file": "src\\click\\testing.py"
+            },
+            {
+                "name": "_is_file_like",
+                "file": "src\\click\\types.py"
+            },
+            {
+                "name": "_guess_type",
+                "file": "src\\click\\types.py"
+            },
+            {
+                "name": "convert_type",
+                "file": "src\\click\\types.py"
+            },
+            {
+                "name": "convert_type",
+                "file": "src\\click\\types.py"
+            },
+            {
+                "name": "convert_type",
+                "file": "src\\click\\types.py"
+            },
+            {
+                "name": "convert_type",
+                "file": "src\\click\\types.py"
+            },
+            {
+                "name": "to_info_dict",
+                "file": "src\\click\\types.py"
+            },
+            {
+                "name": "__call__",
+                "file": "src\\click\\types.py"
+            },
+            {
+                "name": "__call__",
+                "file": "src\\click\\types.py"
+            },
+            {
+                "name": "__call__",
+                "file": "src\\click\\types.py"
+            },
+            {
+                "name": "get_metavar",
+                "file": "src\\click\\types.py"
+            },
+            {
+                "name": "get_missing_message",
+                "file": "src\\click\\types.py"
+            },
+            {
+                "name": "convert",
+                "file": "src\\click\\types.py"
+            },
+            {
+                "name": "split_envvar_value",
+                "file": "src\\click\\types.py"
+            },
+            {
+                "name": "fail",
+                "file": "src\\click\\types.py"
+            },
+            {
+                "name": "shell_complete",
+                "file": "src\\click\\types.py"
+            },
+            {
+                "name": "arity",
+                "file": "src\\click\\types.py"
+            },
+            {
+                "name": "__init__",
+                "file": "src\\click\\types.py"
+            },
+            {
+                "name": "to_info_dict",
+                "file": "src\\click\\types.py"
+            },
+            {
+                "name": "convert",
+                "file": "src\\click\\types.py"
+            },
+            {
+                "name": "convert",
+                "file": "src\\click\\types.py"
+            },
+            {
+                "name": "__repr__",
+                "file": "src\\click\\types.py"
+            },
+            {
+                "name": "convert",
+                "file": "src\\click\\types.py"
+            },
+            {
+                "name": "__repr__",
+                "file": "src\\click\\types.py"
+            },
+            {
+                "name": "__init__",
+                "file": "src\\click\\types.py"
+            },
+            {
+                "name": "to_info_dict",
+                "file": "src\\click\\types.py"
+            },
+            {
+                "name": "_normalized_mapping",
+                "file": "src\\click\\types.py"
+            },
+            {
+                "name": "normalize_choice",
+                "file": "src\\click\\types.py"
+            },
+            {
+                "name": "get_metavar",
+                "file": "src\\click\\types.py"
+            },
+            {
+                "name": "get_missing_message",
+                "file": "src\\click\\types.py"
+            },
+            {
+                "name": "convert",
+                "file": "src\\click\\types.py"
+            },
+            {
+                "name": "get_invalid_choice_message",
+                "file": "src\\click\\types.py"
+            },
+            {
+                "name": "__repr__",
+                "file": "src\\click\\types.py"
+            },
+            {
+                "name": "shell_complete",
+                "file": "src\\click\\types.py"
+            },
+            {
+                "name": "__init__",
+                "file": "src\\click\\types.py"
+            },
+            {
+                "name": "to_info_dict",
+                "file": "src\\click\\types.py"
+            },
+            {
+                "name": "get_metavar",
+                "file": "src\\click\\types.py"
+            },
+            {
+                "name": "_try_to_convert_date",
+                "file": "src\\click\\types.py"
+            },
+            {
+                "name": "convert",
+                "file": "src\\click\\types.py"
+            },
+            {
+                "name": "__repr__",
+                "file": "src\\click\\types.py"
+            },
+            {
+                "name": "convert",
+                "file": "src\\click\\types.py"
+            },
+            {
+                "name": "__init__",
+                "file": "src\\click\\types.py"
+            },
+            {
+                "name": "to_info_dict",
+                "file": "src\\click\\types.py"
+            },
+            {
+                "name": "convert",
+                "file": "src\\click\\types.py"
+            },
+            {
+                "name": "_clamp",
+                "file": "src\\click\\types.py"
+            },
+            {
+                "name": "_describe_range",
+                "file": "src\\click\\types.py"
+            },
+            {
+                "name": "__repr__",
+                "file": "src\\click\\types.py"
+            },
+            {
+                "name": "__repr__",
+                "file": "src\\click\\types.py"
+            },
+            {
+                "name": "_clamp",
+                "file": "src\\click\\types.py"
+            },
+            {
+                "name": "__repr__",
+                "file": "src\\click\\types.py"
+            },
+            {
+                "name": "__init__",
+                "file": "src\\click\\types.py"
+            },
+            {
+                "name": "_clamp",
+                "file": "src\\click\\types.py"
+            },
+            {
+                "name": "str_to_bool",
+                "file": "src\\click\\types.py"
+            },
+            {
+                "name": "convert",
+                "file": "src\\click\\types.py"
+            },
+            {
+                "name": "__repr__",
+                "file": "src\\click\\types.py"
+            },
+            {
+                "name": "convert",
+                "file": "src\\click\\types.py"
+            },
+            {
+                "name": "__repr__",
+                "file": "src\\click\\types.py"
+            },
+            {
+                "name": "__init__",
+                "file": "src\\click\\types.py"
+            },
+            {
+                "name": "to_info_dict",
+                "file": "src\\click\\types.py"
+            },
+            {
+                "name": "resolve_lazy_flag",
+                "file": "src\\click\\types.py"
+            },
+            {
+                "name": "convert",
+                "file": "src\\click\\types.py"
+            },
+            {
+                "name": "shell_complete",
+                "file": "src\\click\\types.py"
+            },
+            {
+                "name": "__init__",
+                "file": "src\\click\\types.py"
+            },
+            {
+                "name": "to_info_dict",
+                "file": "src\\click\\types.py"
+            },
+            {
+                "name": "coerce_path_result",
+                "file": "src\\click\\types.py"
+            },
+            {
+                "name": "convert",
+                "file": "src\\click\\types.py"
+            },
+            {
+                "name": "shell_complete",
+                "file": "src\\click\\types.py"
+            },
+            {
+                "name": "__init__",
+                "file": "src\\click\\types.py"
+            },
+            {
+                "name": "to_info_dict",
+                "file": "src\\click\\types.py"
+            },
+            {
+                "name": "name",
+                "file": "src\\click\\types.py"
+            },
+            {
+                "name": "arity",
+                "file": "src\\click\\types.py"
+            },
+            {
+                "name": "convert",
+                "file": "src\\click\\types.py"
+            },
+            {
+                "name": "__class_getitem__",
+                "file": "src\\click\\types.py"
+            },
+            {
+                "name": "_posixify",
+                "file": "src\\click\\utils.py"
+            },
+            {
+                "name": "_safecall",
+                "file": "src\\click\\utils.py"
+            },
+            {
+                "name": "make_str",
+                "file": "src\\click\\utils.py"
+            },
+            {
+                "name": "_make_default_short_help",
+                "file": "src\\click\\utils.py"
+            },
+            {
+                "name": "echo",
+                "file": "src\\click\\utils.py"
+            },
+            {
+                "name": "_get_binary_stream",
+                "file": "src\\click\\utils.py"
+            },
+            {
+                "name": "_get_text_stream",
+                "file": "src\\click\\utils.py"
+            },
+            {
+                "name": "open_file",
+                "file": "src\\click\\utils.py"
+            },
+            {
+                "name": "format_filename",
+                "file": "src\\click\\utils.py"
+            },
+            {
+                "name": "get_app_dir",
+                "file": "src\\click\\utils.py"
+            },
+            {
+                "name": "_detect_program_name",
+                "file": "src\\click\\utils.py"
+            },
+            {
+                "name": "_expand_args",
+                "file": "src\\click\\utils.py"
+            },
+            {
+                "name": "__getattr__",
+                "file": "src\\click\\utils.py"
+            },
+            {
+                "name": "wrapper",
+                "file": "src\\click\\utils.py"
+            },
+            {
+                "name": "__init__",
+                "file": "src\\click\\utils.py"
+            },
+            {
+                "name": "__getattr__",
+                "file": "src\\click\\utils.py"
+            },
+            {
+                "name": "__repr__",
+                "file": "src\\click\\utils.py"
+            },
+            {
+                "name": "open",
+                "file": "src\\click\\utils.py"
+            },
+            {
+                "name": "close",
+                "file": "src\\click\\utils.py"
+            },
+            {
+                "name": "close_intelligently",
+                "file": "src\\click\\utils.py"
+            },
+            {
+                "name": "__enter__",
+                "file": "src\\click\\utils.py"
+            },
+            {
+                "name": "__exit__",
+                "file": "src\\click\\utils.py"
+            },
+            {
+                "name": "__iter__",
+                "file": "src\\click\\utils.py"
+            },
+            {
+                "name": "__init__",
+                "file": "src\\click\\utils.py"
+            },
+            {
+                "name": "__getattr__",
+                "file": "src\\click\\utils.py"
+            },
+            {
+                "name": "__enter__",
+                "file": "src\\click\\utils.py"
+            },
+            {
+                "name": "__exit__",
+                "file": "src\\click\\utils.py"
+            },
+            {
+                "name": "__repr__",
+                "file": "src\\click\\utils.py"
+            },
+            {
+                "name": "__iter__",
+                "file": "src\\click\\utils.py"
+            },
+            {
+                "name": "__init__",
+                "file": "src\\click\\utils.py"
+            },
+            {
+                "name": "flush",
+                "file": "src\\click\\utils.py"
+            },
+            {
+                "name": "__getattr__",
+                "file": "src\\click\\utils.py"
+            },
+            {
+                "name": "_make_text_stream",
+                "file": "src\\click\\_compat.py"
+            },
+            {
+                "name": "is_ascii_encoding",
+                "file": "src\\click\\_compat.py"
+            },
+            {
+                "name": "get_best_encoding",
+                "file": "src\\click\\_compat.py"
+            },
+            {
+                "name": "_is_binary_reader",
+                "file": "src\\click\\_compat.py"
+            },
+            {
+                "name": "_is_binary_writer",
+                "file": "src\\click\\_compat.py"
+            },
+            {
+                "name": "_find_binary_reader",
+                "file": "src\\click\\_compat.py"
+            },
+            {
+                "name": "_find_binary_writer",
+                "file": "src\\click\\_compat.py"
+            },
+            {
+                "name": "_stream_is_misconfigured",
+                "file": "src\\click\\_compat.py"
+            },
+            {
+                "name": "_is_compat_stream_attr",
+                "file": "src\\click\\_compat.py"
+            },
+            {
+                "name": "_is_compatible_text_stream",
+                "file": "src\\click\\_compat.py"
+            },
+            {
+                "name": "_force_correct_text_stream",
+                "file": "src\\click\\_compat.py"
+            },
+            {
+                "name": "_force_correct_text_reader",
+                "file": "src\\click\\_compat.py"
+            },
+            {
+                "name": "_force_correct_text_writer",
+                "file": "src\\click\\_compat.py"
+            },
+            {
+                "name": "get_binary_stdin",
+                "file": "src\\click\\_compat.py"
+            },
+            {
+                "name": "get_binary_stdout",
+                "file": "src\\click\\_compat.py"
+            },
+            {
+                "name": "get_binary_stderr",
+                "file": "src\\click\\_compat.py"
+            },
+            {
+                "name": "get_text_stdin",
+                "file": "src\\click\\_compat.py"
+            },
+            {
+                "name": "get_text_stdout",
+                "file": "src\\click\\_compat.py"
+            },
+            {
+                "name": "get_text_stderr",
+                "file": "src\\click\\_compat.py"
+            },
+            {
+                "name": "_wrap_io_open",
+                "file": "src\\click\\_compat.py"
+            },
+            {
+                "name": "open_stream",
+                "file": "src\\click\\_compat.py"
+            },
+            {
+                "name": "strip_ansi",
+                "file": "src\\click\\_compat.py"
+            },
+            {
+                "name": "_is_jupyter_kernel_output",
+                "file": "src\\click\\_compat.py"
+            },
+            {
+                "name": "should_strip_ansi",
+                "file": "src\\click\\_compat.py"
+            },
+            {
+                "name": "term_len",
+                "file": "src\\click\\_compat.py"
+            },
+            {
+                "name": "isatty",
+                "file": "src\\click\\_compat.py"
+            },
+            {
+                "name": "_make_cached_stream_func",
+                "file": "src\\click\\_compat.py"
+            },
+            {
+                "name": "__init__",
+                "file": "src\\click\\_compat.py"
+            },
+            {
+                "name": "__del__",
+                "file": "src\\click\\_compat.py"
+            },
+            {
+                "name": "isatty",
+                "file": "src\\click\\_compat.py"
+            },
+            {
+                "name": "__init__",
+                "file": "src\\click\\_compat.py"
+            },
+            {
+                "name": "__getattr__",
+                "file": "src\\click\\_compat.py"
+            },
+            {
+                "name": "read1",
+                "file": "src\\click\\_compat.py"
+            },
+            {
+                "name": "readable",
+                "file": "src\\click\\_compat.py"
+            },
+            {
+                "name": "writable",
+                "file": "src\\click\\_compat.py"
+            },
+            {
+                "name": "seekable",
+                "file": "src\\click\\_compat.py"
+            },
+            {
+                "name": "__init__",
+                "file": "src\\click\\_compat.py"
+            },
+            {
+                "name": "name",
+                "file": "src\\click\\_compat.py"
+            },
+            {
+                "name": "close",
+                "file": "src\\click\\_compat.py"
+            },
+            {
+                "name": "__getattr__",
+                "file": "src\\click\\_compat.py"
+            },
+            {
+                "name": "__enter__",
+                "file": "src\\click\\_compat.py"
+            },
+            {
+                "name": "__exit__",
+                "file": "src\\click\\_compat.py"
+            },
+            {
+                "name": "__repr__",
+                "file": "src\\click\\_compat.py"
+            },
+            {
+                "name": "_get_argv_encoding",
+                "file": "src\\click\\_compat.py"
+            },
+            {
+                "name": "_get_argv_encoding",
+                "file": "src\\click\\_compat.py"
+            },
+            {
+                "name": "_get_windows_console_stream",
+                "file": "src\\click\\_compat.py"
+            },
+            {
+                "name": "func",
+                "file": "src\\click\\_compat.py"
+            },
+            {
+                "name": "_resolve_pager_command",
+                "file": "src\\click\\_termui_impl.py"
+            },
+            {
+                "name": "_pager_contextmanager",
+                "file": "src\\click\\_termui_impl.py"
+            },
+            {
+                "name": "get_pager_file",
+                "file": "src\\click\\_termui_impl.py"
+            },
+            {
+                "name": "_less_uses_raw_mode",
+                "file": "src\\click\\_termui_impl.py"
+            },
+            {
+                "name": "_pipepager",
+                "file": "src\\click\\_termui_impl.py"
+            },
+            {
+                "name": "_tempfilepager",
+                "file": "src\\click\\_termui_impl.py"
+            },
+            {
+                "name": "_nullpager",
+                "file": "src\\click\\_termui_impl.py"
+            },
+            {
+                "name": "open_url",
+                "file": "src\\click\\_termui_impl.py"
+            },
+            {
+                "name": "_translate_ch_to_exc",
+                "file": "src\\click\\_termui_impl.py"
+            },
+            {
+                "name": "__init__",
+                "file": "src\\click\\_termui_impl.py"
+            },
+            {
+                "name": "__enter__",
+                "file": "src\\click\\_termui_impl.py"
+            },
+            {
+                "name": "__exit__",
+                "file": "src\\click\\_termui_impl.py"
+            },
+            {
+                "name": "__iter__",
+                "file": "src\\click\\_termui_impl.py"
+            },
+            {
+                "name": "__next__",
+                "file": "src\\click\\_termui_impl.py"
+            },
+            {
+                "name": "render_finish",
+                "file": "src\\click\\_termui_impl.py"
+            },
+            {
+                "name": "pct",
+                "file": "src\\click\\_termui_impl.py"
+            },
+            {
+                "name": "time_per_iteration",
+                "file": "src\\click\\_termui_impl.py"
+            },
+            {
+                "name": "eta",
+                "file": "src\\click\\_termui_impl.py"
+            },
+            {
+                "name": "format_eta",
+                "file": "src\\click\\_termui_impl.py"
+            },
+            {
+                "name": "format_pos",
+                "file": "src\\click\\_termui_impl.py"
+            },
+            {
+                "name": "format_pct",
+                "file": "src\\click\\_termui_impl.py"
+            },
+            {
+                "name": "format_bar",
+                "file": "src\\click\\_termui_impl.py"
+            },
+            {
+                "name": "format_progress_line",
+                "file": "src\\click\\_termui_impl.py"
+            },
+            {
+                "name": "render_progress",
+                "file": "src\\click\\_termui_impl.py"
+            },
+            {
+                "name": "make_step",
+                "file": "src\\click\\_termui_impl.py"
+            },
+            {
+                "name": "update",
+                "file": "src\\click\\_termui_impl.py"
+            },
+            {
+                "name": "finish",
+                "file": "src\\click\\_termui_impl.py"
+            },
+            {
+                "name": "generator",
+                "file": "src\\click\\_termui_impl.py"
+            },
+            {
+                "name": "__init__",
+                "file": "src\\click\\_termui_impl.py"
+            },
+            {
+                "name": "write",
+                "file": "src\\click\\_termui_impl.py"
+            },
+            {
+                "name": "writelines",
+                "file": "src\\click\\_termui_impl.py"
+            },
+            {
+                "name": "flush",
+                "file": "src\\click\\_termui_impl.py"
+            },
+            {
+                "name": "close",
+                "file": "src\\click\\_termui_impl.py"
+            },
+            {
+                "name": "__getattr__",
+                "file": "src\\click\\_termui_impl.py"
+            },
+            {
+                "name": "__init__",
+                "file": "src\\click\\_termui_impl.py"
+            },
+            {
+                "name": "get_editor",
+                "file": "src\\click\\_termui_impl.py"
+            },
+            {
+                "name": "edit_files",
+                "file": "src\\click\\_termui_impl.py"
+            },
+            {
+                "name": "edit",
+                "file": "src\\click\\_termui_impl.py"
+            },
+            {
+                "name": "edit",
+                "file": "src\\click\\_termui_impl.py"
+            },
+            {
+                "name": "edit",
+                "file": "src\\click\\_termui_impl.py"
+            },
+            {
+                "name": "_unquote_file",
+                "file": "src\\click\\_termui_impl.py"
+            },
+            {
+                "name": "raw_terminal",
+                "file": "src\\click\\_termui_impl.py"
+            },
+            {
+                "name": "getchar",
+                "file": "src\\click\\_termui_impl.py"
+            },
+            {
+                "name": "raw_terminal",
+                "file": "src\\click\\_termui_impl.py"
+            },
+            {
+                "name": "getchar",
+                "file": "src\\click\\_termui_impl.py"
+            },
+            {
+                "name": "_wrap_chunks",
+                "file": "src\\click\\_textwrap.py"
+            },
+            {
+                "name": "extra_indent",
+                "file": "src\\click\\_textwrap.py"
+            },
+            {
+                "name": "indent_only",
+                "file": "src\\click\\_textwrap.py"
+            },
+            {
+                "name": "__repr__",
+                "file": "src\\click\\_utils.py"
+            },
+            {
+                "name": "__reduce_ex__",
+                "file": "src\\click\\_utils.py"
+            },
+            {
+                "name": "_get_text_stdin",
+                "file": "src\\click\\_winconsole.py"
+            },
+            {
+                "name": "_get_text_stdout",
+                "file": "src\\click\\_winconsole.py"
+            },
+            {
+                "name": "_get_text_stderr",
+                "file": "src\\click\\_winconsole.py"
+            },
+            {
+                "name": "_is_console",
+                "file": "src\\click\\_winconsole.py"
+            },
+            {
+                "name": "_get_windows_console_stream",
+                "file": "src\\click\\_winconsole.py"
+            },
+            {
+                "name": "get_buffer",
+                "file": "src\\click\\_winconsole.py"
+            },
+            {
+                "name": "__init__",
+                "file": "src\\click\\_winconsole.py"
+            },
+            {
+                "name": "isatty",
+                "file": "src\\click\\_winconsole.py"
+            },
+            {
+                "name": "readable",
+                "file": "src\\click\\_winconsole.py"
+            },
+            {
+                "name": "readinto",
+                "file": "src\\click\\_winconsole.py"
+            },
+            {
+                "name": "writable",
+                "file": "src\\click\\_winconsole.py"
+            },
+            {
+                "name": "_get_error_message",
+                "file": "src\\click\\_winconsole.py"
+            },
+            {
+                "name": "write",
+                "file": "src\\click\\_winconsole.py"
+            },
+            {
+                "name": "__init__",
+                "file": "src\\click\\_winconsole.py"
+            },
+            {
+                "name": "name",
+                "file": "src\\click\\_winconsole.py"
+            },
+            {
+                "name": "write",
+                "file": "src\\click\\_winconsole.py"
+            },
+            {
+                "name": "writelines",
+                "file": "src\\click\\_winconsole.py"
+            },
+            {
+                "name": "__getattr__",
+                "file": "src\\click\\_winconsole.py"
+            },
+            {
+                "name": "isatty",
+                "file": "src\\click\\_winconsole.py"
+            },
+            {
+                "name": "__repr__",
+                "file": "src\\click\\_winconsole.py"
+            },
+            {
+                "name": "__getattr__",
+                "file": "src\\click\\__init__.py"
+            }
+        ],
+        "classes": [
+            {
+                "name": "ParameterSource",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "Context",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "Command",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "_FakeSubclassCheck",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "_BaseCommand",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "Group",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "_MultiCommand",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "CommandCollection",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "Parameter",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "Option",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "Argument",
+                "file": "src\\click\\core.py"
+            },
+            {
+                "name": "ClickException",
+                "file": "src\\click\\exceptions.py"
+            },
+            {
+                "name": "UsageError",
+                "file": "src\\click\\exceptions.py"
+            },
+            {
+                "name": "BadParameter",
+                "file": "src\\click\\exceptions.py"
+            },
+            {
+                "name": "MissingParameter",
+                "file": "src\\click\\exceptions.py"
+            },
+            {
+                "name": "NoSuchOption",
+                "file": "src\\click\\exceptions.py"
+            },
+            {
+                "name": "NoSuchCommand",
+                "file": "src\\click\\exceptions.py"
+            },
+            {
+                "name": "BadOptionUsage",
+                "file": "src\\click\\exceptions.py"
+            },
+            {
+                "name": "BadArgumentUsage",
+                "file": "src\\click\\exceptions.py"
+            },
+            {
+                "name": "NoArgsIsHelpError",
+                "file": "src\\click\\exceptions.py"
+            },
+            {
+                "name": "FileError",
+                "file": "src\\click\\exceptions.py"
+            },
+            {
+                "name": "Abort",
+                "file": "src\\click\\exceptions.py"
+            },
+            {
+                "name": "Exit",
+                "file": "src\\click\\exceptions.py"
+            },
+            {
+                "name": "HelpFormatter",
+                "file": "src\\click\\formatting.py"
+            },
+            {
+                "name": "_Option",
+                "file": "src\\click\\parser.py"
+            },
+            {
+                "name": "_Argument",
+                "file": "src\\click\\parser.py"
+            },
+            {
+                "name": "_ParsingState",
+                "file": "src\\click\\parser.py"
+            },
+            {
+                "name": "_OptionParser",
+                "file": "src\\click\\parser.py"
+            },
+            {
+                "name": "CompletionItem",
+                "file": "src\\click\\shell_completion.py"
+            },
+            {
+                "name": "_SourceVarsDict",
+                "file": "src\\click\\shell_completion.py"
+            },
+            {
+                "name": "ShellComplete",
+                "file": "src\\click\\shell_completion.py"
+            },
+            {
+                "name": "BashComplete",
+                "file": "src\\click\\shell_completion.py"
+            },
+            {
+                "name": "ZshComplete",
+                "file": "src\\click\\shell_completion.py"
+            },
+            {
+                "name": "FishComplete",
+                "file": "src\\click\\shell_completion.py"
+            },
+            {
+                "name": "PowerShellComplete",
+                "file": "src\\click\\shell_completion.py"
+            },
+            {
+                "name": "EchoingStdin",
+                "file": "src\\click\\testing.py"
+            },
+            {
+                "name": "_FDCapture",
+                "file": "src\\click\\testing.py"
+            },
+            {
+                "name": "BytesIOCopy",
+                "file": "src\\click\\testing.py"
+            },
+            {
+                "name": "StreamMixer",
+                "file": "src\\click\\testing.py"
+            },
+            {
+                "name": "_NamedTextIOWrapper",
+                "file": "src\\click\\testing.py"
+            },
+            {
+                "name": "Result",
+                "file": "src\\click\\testing.py"
+            },
+            {
+                "name": "CliRunner",
+                "file": "src\\click\\testing.py"
+            },
+            {
+                "name": "ParamTypeInfoDict",
+                "file": "src\\click\\types.py"
+            },
+            {
+                "name": "ParamType",
+                "file": "src\\click\\types.py"
+            },
+            {
+                "name": "CompositeParamType",
+                "file": "src\\click\\types.py"
+            },
+            {
+                "name": "FuncParamTypeInfoDict",
+                "file": "src\\click\\types.py"
+            },
+            {
+                "name": "FuncParamType",
+                "file": "src\\click\\types.py"
+            },
+            {
+                "name": "UnprocessedParamType",
+                "file": "src\\click\\types.py"
+            },
+            {
+                "name": "StringParamType",
+                "file": "src\\click\\types.py"
+            },
+            {
+                "name": "ChoiceInfoDict",
+                "file": "src\\click\\types.py"
+            },
+            {
+                "name": "Choice",
+                "file": "src\\click\\types.py"
+            },
+            {
+                "name": "DateTimeInfoDict",
+                "file": "src\\click\\types.py"
+            },
+            {
+                "name": "DateTime",
+                "file": "src\\click\\types.py"
+            },
+            {
+                "name": "_NumberParamTypeBase",
+                "file": "src\\click\\types.py"
+            },
+            {
+                "name": "NumberRangeInfoDict",
+                "file": "src\\click\\types.py"
+            },
+            {
+                "name": "_NumberRangeBase",
+                "file": "src\\click\\types.py"
+            },
+            {
+                "name": "IntParamType",
+                "file": "src\\click\\types.py"
+            },
+            {
+                "name": "IntRange",
+                "file": "src\\click\\types.py"
+            },
+            {
+                "name": "FloatParamType",
+                "file": "src\\click\\types.py"
+            },
+            {
+                "name": "FloatRange",
+                "file": "src\\click\\types.py"
+            },
+            {
+                "name": "BoolParamType",
+                "file": "src\\click\\types.py"
+            },
+            {
+                "name": "UUIDParameterType",
+                "file": "src\\click\\types.py"
+            },
+            {
+                "name": "FileInfoDict",
+                "file": "src\\click\\types.py"
+            },
+            {
+                "name": "File",
+                "file": "src\\click\\types.py"
+            },
+            {
+                "name": "PathInfoDict",
+                "file": "src\\click\\types.py"
+            },
+            {
+                "name": "Path",
+                "file": "src\\click\\types.py"
+            },
+            {
+                "name": "TupleInfoDict",
+                "file": "src\\click\\types.py"
+            },
+            {
+                "name": "Tuple",
+                "file": "src\\click\\types.py"
+            },
+            {
+                "name": "OptionHelpExtra",
+                "file": "src\\click\\types.py"
+            },
+            {
+                "name": "_LazyFile",
+                "file": "src\\click\\utils.py"
+            },
+            {
+                "name": "_KeepOpenFile",
+                "file": "src\\click\\utils.py"
+            },
+            {
+                "name": "_PacifyFlushWrapper",
+                "file": "src\\click\\utils.py"
+            },
+            {
+                "name": "_NonClosingTextIOWrapper",
+                "file": "src\\click\\_compat.py"
+            },
+            {
+                "name": "_FixupStream",
+                "file": "src\\click\\_compat.py"
+            },
+            {
+                "name": "_AtomicFile",
+                "file": "src\\click\\_compat.py"
+            },
+            {
+                "name": "ProgressBar",
+                "file": "src\\click\\_termui_impl.py"
+            },
+            {
+                "name": "_PagerWriter",
+                "file": "src\\click\\_termui_impl.py"
+            },
+            {
+                "name": "Editor",
+                "file": "src\\click\\_termui_impl.py"
+            },
+            {
+                "name": "TextWrapper",
+                "file": "src\\click\\_textwrap.py"
+            },
+            {
+                "name": "Sentinel",
+                "file": "src\\click\\_utils.py"
+            },
+            {
+                "name": "_WindowsConsoleRawIOBase",
+                "file": "src\\click\\_winconsole.py"
+            },
+            {
+                "name": "_WindowsConsoleReader",
+                "file": "src\\click\\_winconsole.py"
+            },
+            {
+                "name": "_WindowsConsoleWriter",
+                "file": "src\\click\\_winconsole.py"
+            },
+            {
+                "name": "ConsoleStream",
+                "file": "src\\click\\_winconsole.py"
+            },
+            {
+                "name": "Py_buffer",
+                "file": "src\\click\\_winconsole.py"
+            }
+        ]
+    },
+    "testing_information": {
+        "frameworks": [
+            "pytest"
+        ],
+        "test_files": [
+            "tests\\conftest.py",
+            "tests\\test_abort_interrupt.py",
+            "tests\\test_arguments.py",
+            "tests\\test_basic.py",
+            "tests\\test_chain.py",
+            "tests\\test_command_decorators.py",
+            "tests\\test_commands.py",
+            "tests\\test_compat.py",
+            "tests\\test_context.py",
+            "tests\\test_custom_classes.py",
+            "tests\\test_defaults.py",
+            "tests\\test_deprecations.py",
+            "tests\\test_exceptions\\test_FileError.py",
+            "tests\\test_formatting.py",
+            "tests\\test_imports.py",
+            "tests\\test_info_dict.py",
+            "tests\\test_normalization.py",
+            "tests\\test_options.py",
+            "tests\\test_parser.py",
+            "tests\\test_shell_completion.py",
+            "tests\\test_stream_lifecycle.py",
+            "tests\\test_termui.py",
+            "tests\\test_testing.py",
+            "tests\\test_types\\test_Choice.py",
+            "tests\\test_types\\test_File.py",
+            "tests\\test_types\\test_FloatRange.py",
+            "tests\\test_types\\test_FuncParamType.py",
+            "tests\\test_types\\test_IntRange.py",
+            "tests\\test_types\\test_ParamType.py",
+            "tests\\test_types\\test_Path.py",
+            "tests\\test_types\\test_convert_type.py",
+            "tests\\test_utils\\test_KeepOpenFile.py",
+            "tests\\test_utils\\test_LazyFile.py",
+            "tests\\test_utils\\test__detect_program_name.py",
+            "tests\\test_utils\\test__expand_args.py",
+            "tests\\test_utils\\test_confirm.py",
+            "tests\\test_utils\\test_echo.py",
+            "tests\\test_utils\\test_echo_via_pager.py",
+            "tests\\test_utils\\test_format_filename.py",
+            "tests\\test_utils\\test_make_default_short_help.py",
+            "tests\\test_utils\\test_open_file.py",
+            "tests\\test_utils\\test_prompt.py",
+            "tests\\test_utils\\test_sentinel.py",
+            "tests\\test_utils\\test_style.py"
+        ]
     }
 }
