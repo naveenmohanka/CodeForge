@@ -1,0 +1,156 @@
+{
+    "schema_version": "1.0",
+    "repository": {
+        "name": "click",
+        "path": "C:\\Users\\KIIT\\Desktop\\CAFFIENATHON\\click"
+    },
+    "readme": {
+        "project_name": "Click",
+        "description": "Click is a Python package for creating beautiful command line interfaces",
+        "features": [
+            "  Arbitrary nesting of commands",
+            "  Automatic help page generation",
+            "  Supports lazy loading of subcommands at runtime"
+        ]
+    },
+    "dependencies": {
+        "project_dependencies": [],
+        "python_version": ">=3.11",
+        "optional_dependencies": {},
+        "dependency_groups": {
+            "dev": [
+                "ruff",
+                "tox",
+                "tox-uv"
+            ],
+            "docs": [
+                "myst-parser",
+                "pallets-sphinx-themes",
+                "sphinx",
+                "sphinx-tabs",
+                "sphinxcontrib-log-cabinet"
+            ],
+            "docs-auto": [
+                "sphinx-autobuild"
+            ],
+            "gha-update": [
+                "gha-update ; python_full_version >= '3.12'"
+            ],
+            "pre-commit": [
+                "pre-commit",
+                "pre-commit-uv"
+            ],
+            "tests": [
+                "pytest"
+            ],
+            "tests-random": [
+                "pytest",
+                "pytest-randomly",
+                "pytest-xdist"
+            ],
+            "typing": [
+                "mypy",
+                "pyright",
+                "pytest"
+            ]
+        },
+        "build_dependencies": [
+            "flit_core>=3.11,<4"
+        ]
+    },
+    "structure": {
+        "repository_path": "C:\\Users\\KIIT\\Desktop\\CAFFIENATHON\\click",
+        "top_level_items": [
+            {
+                "name": ".devcontainer",
+                "type": "directory"
+            },
+            {
+                "name": ".editorconfig",
+                "type": "file"
+            },
+            {
+                "name": ".git",
+                "type": "directory"
+            },
+            {
+                "name": ".github",
+                "type": "directory"
+            },
+            {
+                "name": ".gitignore",
+                "type": "file"
+            },
+            {
+                "name": ".pre-commit-config.yaml",
+                "type": "file"
+            },
+            {
+                "name": ".readthedocs.yaml",
+                "type": "file"
+            },
+            {
+                "name": "CHANGES.md",
+                "type": "file"
+            },
+            {
+                "name": "docs",
+                "type": "directory"
+            },
+            {
+                "name": "examples",
+                "type": "directory"
+            },
+            {
+                "name": "LICENSE.txt",
+                "type": "file"
+            },
+            {
+                "name": "pyproject.toml",
+                "type": "file"
+            },
+            {
+                "name": "README.md",
+                "type": "file"
+            },
+            {
+                "name": "src",
+                "type": "directory"
+            },
+            {
+                "name": "tests",
+                "type": "directory"
+            },
+            {
+                "name": "uv.lock",
+                "type": "file"
+            }
+        ],
+        "total_files": 179,
+        "total_folders": 26,
+        "important_directories": [
+            "src",
+            "tests",
+            "docs",
+            "examples",
+            ".github"
+        ]
+    },
+    "languages": {
+        "Python": 91,
+        "Shell": 1
+    },
+    "code_statistics": {
+        "files_analyzed": 92,
+        "total_lines": 30491,
+        "code_lines": 23354,
+        "blank_lines": 5566,
+        "comment_lines": 1571
+    },
+    "todo_analysis": {
+        "todo_count": 0,
+        "fixme_count": 0,
+        "todo_items": [],
+        "fixme_items": []
+    }
+}

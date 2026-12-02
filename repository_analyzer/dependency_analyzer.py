@@ -1,16 +1,21 @@
 
-
 import tomllib
 from pathlib import Path
 
 
 def analyze_dependencies(repo_path):
-    repo_path = Path(repo_path)
+    repo_path = Path(repo_path).resolve()
     pyproject_file = repo_path / "pyproject.toml"
 
     if not pyproject_file.exists():
         print("No pyproject.toml file found.")
-        return
+        return {
+            "project_dependencies": [],
+            "python_version": "Not specified",
+            "optional_dependencies": {},
+            "dependency_groups": {},
+            "build_dependencies": []
+        }
 
     with open(pyproject_file, "rb") as file:
         data = tomllib.load(file)
@@ -33,8 +38,10 @@ def analyze_dependencies(repo_path):
         print("No project dependencies found.")
 
     # Python version
+    python_version = project.get("requires-python", "Not specified")
+
     print("\nPython Version Requirement:")
-    print(project.get("requires-python", "Not specified"))
+    print(python_version)
 
     # Optional dependencies
     print("\nOptional Dependencies:")
@@ -47,7 +54,7 @@ def analyze_dependencies(repo_path):
     else:
         print("No optional dependencies found.")
 
-    # Development and other dependency groups
+    # Dependency groups
     print("\nDependency Groups:")
 
     if dependency_groups:
@@ -67,6 +74,15 @@ def analyze_dependencies(repo_path):
             print("-", dependency)
     else:
         print("No build dependencies found.")
+
+    # Return structured data
+    return {
+        "project_dependencies": dependencies,
+        "python_version": python_version,
+        "optional_dependencies": optional_dependencies,
+        "dependency_groups": dependency_groups,
+        "build_dependencies": build_dependencies
+    }
 
 
 if __name__ == "__main__":

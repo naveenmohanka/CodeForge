@@ -10,7 +10,6 @@ SUPPORTED_EXTENSIONS = {
     ".php", ".rb", ".sh",
 }
 
-# Detect TODO or FIXME inside comments
 MARKER_PATTERN = re.compile(
     r"(?:#|//|/\*|\*)\s*(TODO|FIXME)\b",
     re.IGNORECASE
@@ -18,11 +17,11 @@ MARKER_PATTERN = re.compile(
 
 
 def analyze_todos(repo_path):
-    repo_path = Path(repo_path)
+    repo_path = Path(repo_path).resolve()
 
     if not repo_path.exists() or not repo_path.is_dir():
         print("Invalid repository path.")
-        return
+        return None
 
     todo_items = []
     fixme_items = []
@@ -37,8 +36,10 @@ def analyze_todos(repo_path):
 
     for file_path in repo_path.rglob("*"):
 
-        # Skip unwanted directories
-        if any(part in ignored_directories for part in file_path.parts):
+        if any(
+            part in ignored_directories
+            for part in file_path.relative_to(repo_path).parts
+        ):
             continue
 
         if not file_path.is_file():
@@ -59,11 +60,11 @@ def analyze_todos(repo_path):
 
                     marker = match.group(1).upper()
 
-                    item = (
-                        file_path,
-                        line_number,
-                        line.strip()
-                    )
+                    item = {
+                        "file": str(file_path.relative_to(repo_path)),
+                        "line": line_number,
+                        "content": line.strip()
+                    }
 
                     if marker == "TODO":
                         todo_items.append(item)
@@ -83,17 +84,27 @@ def analyze_todos(repo_path):
 
     if todo_items:
         print("\nTODO Items:")
-
-        for file_path, line_number, content in todo_items:
-            relative_path = file_path.relative_to(repo_path)
-            print(f"{relative_path}:{line_number} - {content}")
+        for item in todo_items:
+            print(
+                f"{item['file']}:{item['line']} - "
+                f"{item['content']}"
+            )
 
     if fixme_items:
         print("\nFIXME Items:")
+        for item in fixme_items:
+            print(
+                f"{item['file']}:{item['line']} - "
+                f"{item['content']}"
+            )
 
-        for file_path, line_number, content in fixme_items:
-            relative_path = file_path.relative_to(repo_path)
-            print(f"{relative_path}:{line_number} - {content}")
+    # Return structured data
+    return {
+        "todo_count": len(todo_items),
+        "fixme_count": len(fixme_items),
+        "todo_items": todo_items,
+        "fixme_items": fixme_items
+    }
 
 
 if __name__ == "__main__":

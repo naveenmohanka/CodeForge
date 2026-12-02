@@ -1,5 +1,7 @@
 
 import sys
+import json
+from pathlib import Path
 
 from repository_analyzer.analyzer import analyze_repository
 from repository_analyzer.dependency_analyzer import analyze_dependencies
@@ -14,27 +16,59 @@ def main():
         print("Please provide a repository path.")
         return
 
-    repo_path = sys.argv[1]
+    repo_path = Path(sys.argv[1]).resolve()
+
+    if not repo_path.exists() or not repo_path.is_dir():
+        print("Error: Invalid repository path.")
+        return
 
     print("\n========== CODEFORGE REPOSITORY ANALYZER ==========")
 
     print("\n[1] README ANALYSIS")
-    analyze_repository(repo_path)
+    readme_data = analyze_repository(repo_path)
 
     print("\n[2] DEPENDENCY ANALYSIS")
-    analyze_dependencies(repo_path)
+    dependency_data = analyze_dependencies(repo_path)
 
     print("\n[3] STRUCTURE ANALYSIS")
-    analyze_structure(repo_path)
+    structure_data = analyze_structure(repo_path)
 
     print("\n[4] PROGRAMMING LANGUAGE ANALYSIS")
-    analyze_languages(repo_path)
+    language_data = analyze_languages(repo_path)
 
     print("\n[5] CODE FILE STATISTICS")
-    analyze_code_statistics(repo_path)
+    statistics_data = analyze_code_statistics(repo_path)
 
     print("\n[6] TODO AND FIXME ANALYSIS")
-    analyze_todos(repo_path)
+    todo_data = analyze_todos(repo_path)
+
+    # Combine all analyzer results
+    repository_profile = {
+        "schema_version": "1.0",
+        "repository": {
+            "name": repo_path.name,
+            "path": str(repo_path)
+        },
+        "readme": readme_data,
+        "dependencies": dependency_data,
+        "structure": structure_data,
+        "languages": language_data,
+        "code_statistics": statistics_data,
+        "todo_analysis": todo_data
+    }
+
+    # Create output directory
+    output_dir = Path(__file__).resolve().parent.parent / "output"
+    output_dir.mkdir(parents=True, exist_ok=True)
+
+    # Save JSON profile
+    output_file = output_dir / "repository_profile.json"
+
+    with open(output_file, "w", encoding="utf-8") as file:
+        json.dump(repository_profile, file, indent=4, ensure_ascii=False)
+
+    print("\n========== PROFILE GENERATED ==========")
+    print(f"Repository profile saved at: {output_file}")
 
 
 if __name__ == "__main__":

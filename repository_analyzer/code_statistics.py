@@ -3,7 +3,6 @@ from pathlib import Path
 import sys
 
 
-# File extensions supported by the analyzer
 SUPPORTED_EXTENSIONS = {
     ".py",
     ".c",
@@ -22,11 +21,11 @@ SUPPORTED_EXTENSIONS = {
 
 
 def analyze_code_statistics(repo_path):
-    repo_path = Path(repo_path)
+    repo_path = Path(repo_path).resolve()
 
     if not repo_path.exists() or not repo_path.is_dir():
         print("Invalid repository path.")
-        return
+        return None
 
     total_lines = 0
     code_lines = 0
@@ -45,7 +44,10 @@ def analyze_code_statistics(repo_path):
     for file_path in repo_path.rglob("*"):
 
         # Ignore unwanted directories
-        if any(part in ignored_directories for part in file_path.parts):
+        if any(
+            part in ignored_directories
+            for part in file_path.relative_to(repo_path).parts
+        ):
             continue
 
         if not file_path.is_file():
@@ -83,7 +85,6 @@ def analyze_code_statistics(repo_path):
                     code_lines += 1
 
         except (UnicodeDecodeError, OSError):
-            # Skip files that cannot be read as text
             continue
 
     print("\nCode File Statistics")
@@ -93,6 +94,15 @@ def analyze_code_statistics(repo_path):
     print(f"Code lines: {code_lines}")
     print(f"Blank lines: {blank_lines}")
     print(f"Comment lines: {comment_lines}")
+
+    # Return structured data
+    return {
+        "files_analyzed": analyzed_files,
+        "total_lines": total_lines,
+        "code_lines": code_lines,
+        "blank_lines": blank_lines,
+        "comment_lines": comment_lines
+    }
 
 
 if __name__ == "__main__":

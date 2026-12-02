@@ -9,11 +9,11 @@ def analyze_repository(repo_path):
     # Validate repository path
     if not path.exists():
         print("Error: Repository path does not exist.")
-        return
+        return None
 
     if not path.is_dir():
         print("Error: The given path is not a directory.")
-        return
+        return None
 
     print(f"Repository found: {path}")
 
@@ -33,17 +33,18 @@ def analyze_repository(repo_path):
 
     if not readme_path.exists() or not readme_path.is_file():
         print("README.md not found in this repository.")
-        return
+        return {
+            "project_name": "Not found",
+            "description": "Not found",
+            "features": []
+        }
 
     content = readme_path.read_text(
         encoding="utf-8",
         errors="replace"
     )
 
-    # Extract project information
     lines = content.splitlines()
-
-    print("\n--- PROJECT INFORMATION ---")
 
     # Extract project name
     project_name = "Not found"
@@ -53,6 +54,7 @@ def analyze_repository(repo_path):
             project_name = line[2:].strip()
             break
 
+    print("\n--- PROJECT INFORMATION ---")
     print(f"Project Name: {project_name}")
 
     # Extract description
@@ -82,7 +84,6 @@ def analyze_repository(repo_path):
 
                 if next_line.startswith(("- ", "* ")):
                     features.append(next_line[2:])
-
                 elif next_line and features:
                     break
 
@@ -91,6 +92,13 @@ def analyze_repository(repo_path):
             print(f"- {feature}")
     else:
         print("No features found.")
+
+    # Return structured data for integration
+    return {
+        "project_name": project_name,
+        "description": description,
+        "features": features
+    }
 
 
 if __name__ == "__main__":

@@ -4,7 +4,6 @@ from collections import Counter
 import sys
 
 
-# File extensions mapped to programming languages
 LANGUAGE_EXTENSIONS = {
     ".py": "Python",
     ".c": "C",
@@ -25,16 +24,14 @@ LANGUAGE_EXTENSIONS = {
 
 
 def analyze_languages(repo_path):
-    repo_path = Path(repo_path)
+    repo_path = Path(repo_path).resolve()
 
-    # Check whether the repository exists
     if not repo_path.exists() or not repo_path.is_dir():
         print("Invalid repository path.")
-        return
+        return None
 
     language_counts = Counter()
 
-    # Directories that should be ignored
     ignored_directories = {
         ".git",
         "__pycache__",
@@ -43,35 +40,34 @@ def analyze_languages(repo_path):
         "node_modules",
     }
 
-    # Scan files inside the repository
     for file_path in repo_path.rglob("*"):
 
-        # Ignore files inside unwanted directories
-        if any(part in ignored_directories for part in file_path.parts):
+        if any(
+            part in ignored_directories
+            for part in file_path.relative_to(repo_path).parts
+        ):
             continue
 
         if file_path.is_file():
             extension = file_path.suffix.lower()
 
-            # Count files based on their extension
             if extension in LANGUAGE_EXTENSIONS:
                 language = LANGUAGE_EXTENSIONS[extension]
                 language_counts[language] += 1
 
-    # Display the results
     print("\nProgramming Language Analysis")
     print("---------------------------")
 
     if not language_counts:
         print("No recognized programming languages found.")
-        return
+    else:
+        for language, count in language_counts.most_common():
+            print(f"{language}: {count} files")
 
-    for language, count in language_counts.most_common():
-        print(f"{language}: {count} files")
+    # Return structured data
+    return dict(language_counts.most_common())
 
 
-# Run the analyzer when this file is executed directly
 if __name__ == "__main__":
     repo_path = sys.argv[1] if len(sys.argv) > 1 else "../click"
     analyze_languages(repo_path)
-

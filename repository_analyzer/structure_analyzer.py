@@ -1,30 +1,39 @@
 
-
 from pathlib import Path
 
 
 def analyze_structure(repo_path):
-    repo_path = Path(repo_path)
+    repo_path = Path(repo_path).resolve()
 
     if not repo_path.exists():
         print("Repository path does not exist.")
-        return
+        return None
 
     if not repo_path.is_dir():
         print("The given path is not a directory.")
-        return
+        return None
 
     print("\n--- Repository Structure Analysis ---")
-    print(f"\nRepository: {repo_path.resolve()}")
+    print(f"\nRepository: {repo_path}")
 
     # Display top-level files and folders
     print("\nTop-Level Structure:")
 
+    top_level_items = []
+
     for item in sorted(repo_path.iterdir()):
         if item.is_dir():
             print(f"[DIR]  {item.name}/")
+            top_level_items.append({
+                "name": item.name,
+                "type": "directory"
+            })
         else:
             print(f"[FILE] {item.name}")
+            top_level_items.append({
+                "name": item.name,
+                "type": "file"
+            })
 
     # Count files and folders recursively
     total_files = 0
@@ -59,13 +68,25 @@ def analyze_structure(repo_path):
 
     print("\nImportant Folders:")
 
+    found_folders = []
+
     for folder in important_folders:
         folder_path = repo_path / folder
 
         if folder_path.is_dir():
             print(f"- {folder}/ : Found")
+            found_folders.append(folder)
         else:
             print(f"- {folder}/ : Not found")
+
+    # Return structured data
+    return {
+        "repository_path": str(repo_path),
+        "top_level_items": top_level_items,
+        "total_files": total_files,
+        "total_folders": total_folders,
+        "important_directories": found_folders
+    }
 
 
 if __name__ == "__main__":
